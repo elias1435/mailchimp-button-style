@@ -1,6 +1,7 @@
 <html>
-<head><title>Mailchimp Button Style</title></head>
+<head><title>Animated Mailchimp Button Style</title></head>
 <style>
+
 :root {
     --cta-background-color: #000000;
     --cta-background-color-disabled: #dbd9d2;
@@ -18,7 +19,7 @@
     --hover-bg-bt-color: #DC3264;
     --selection-background-color: rgba(255, 224, 27, .15);
 }
-.footer-full-width a {
+.animated-button a {
     cursor: pointer;
     -webkit-appearance: none;
     -moz-appearance: none;
@@ -46,7 +47,7 @@ cubic-bezier(.5, 2.5, .7, .7);
     position: relative;
     transform: translateY(0);
 }
-.footer-full-width a:hover {
+.animated-button a:hover {
     background: var(--cta-hovered-background-color, var(--hover-bg-bt-color));
     color: var(--cta-hovered-text-color, var(--cta-text-color));
     -webkit-box-shadow: 0 0 0 var(--cta-stroke-width, 0) var(--cta-stroke-color), 0 var(--animation-depth, .375em) 0 0 var(--cta-depth-color);
@@ -55,7 +56,7 @@ cubic-bezier(.5, 2.5, .7, .7);
     -ms-transform: translateY(calc(-1*var(--animation-depth,.375em)));
     transform: translateY(calc(-1 * var(--animation-depth, .375em)));
 }
-.footer-full-width a:before {
+.animated-button a:before {
     content: "";
     border-radius: var(--cta-border-radius);
     width: 100%;
@@ -66,14 +67,14 @@ cubic-bezier(.5, 2.5, .7, .7);
     bottom: 0;
     left: 0;
 }
-.footer-full-width a:hover:before {
+.animated-button a:hover:before {
     bottom: calc(-1 * (var(--animation-depth, .375em) * 1.1));
 }
   
 </style>
 <body>
 
-<div class="footer-full-width">        
+<div class="animated-button">        
   <a href="https://coaching-place.com/contact/">Contact</a>
 </div>
 
